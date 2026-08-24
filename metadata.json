@@ -1,0 +1,6 @@
+{
+  "name": "TITAN CAR - Premium Automotive Showroom",
+  "description": "Official luxury automotive showroom and dealership in Algeria featuring curated inventory, bespoke vehicle sourcing, and VIP consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
